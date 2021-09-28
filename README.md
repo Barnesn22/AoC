@@ -1,2 +1,3 @@
 "# LegendsOfRuneterraBattlegrounds" 
 "# LegendsOfRuneterraBattlegrounds" 
+"# LeagueBattlegrounds" 
